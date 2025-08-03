@@ -1,0 +1,39 @@
+# === Java compiled files ===
+*.class
+
+# === Maven target directory ===
+/target/
+
+# === Logs ===
+*.log
+logs/
+*.out
+
+# === Eclipse IDE ===
+*.classpath
+*.project
+*.settings/
+.metadata/
+
+# === IntelliJ IDEA ===
+*.iml
+.idea/
+out/
+
+# === VS Code ===
+.vscode/
+
+# === OS-specific files ===
+.DS_Store
+Thumbs.db
+
+# === Spring Boot Devtools config ===
+.spring-boot-devtools.properties
+
+# === Environment variables / secrets ===
+.env
+*.env
+
+# === Misc ===
+bin/
+tmp/
